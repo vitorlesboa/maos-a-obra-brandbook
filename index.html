@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mãos à Obra Serviços — Brand Book Oficial</title>
+  <meta name="description" content="Edição Especial de Rebranding: Manual Interativo de Identidade Visual, Antes e Depois, Paleta, Tipografia, Uniformes e Kit Completo em PNG da Mãos à Obra Serviços — Brasília e região." />
+  <link rel="icon" type="image/png" href="assets/avatars/avatar-preto-amarelo.png" />
+  <meta name="theme-color" content="#121315" />
+
+  <!-- Open Graph / WhatsApp Preview -->
+  <meta property="og:title" content="Mãos à Obra Serviços — Nova Identidade Visual (Brand Book)" />
+  <meta property="og:description" content="Um presente especial: explore o Brand Book interativo com a nova logo, transformação antes e depois, uniformes e kit completo em PNG." />
+  <meta property="og:image" content="assets/logos/capa-whatsapp.png" />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Ambient Golden Cursor Glow (Desktop) -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Confetti Canvas (Gift Celebration) -->
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <!-- CINEMATIC GIFT REVEAL CURTAIN -->
+  <div class="intro-curtain" id="introCurtain" role="dialog" aria-label="Abertura Brand Book Mãos à Obra Serviços">
+    <div class="intro-grid" aria-hidden="true"></div>
+    <div class="intro-inner">
+      <div class="intro-kicker">UM PRESENTE ESPECIAL • BRASÍLIA — DF</div>
+      <div class="intro-monogram-wrap">
+        <div class="intro-aura"></div>
+        <img src="assets/logos/icone-m-amarelo.png" alt="Monograma M" class="intro-monogram" />
+      </div>
+      <div class="intro-line"></div>
+      <div class="intro-title">MÃOS À OBRA SERVIÇOS</div>
+      <div class="intro-sub">A NOVA IDENTIDADE VISUAL</div>
+      <button class="intro-skip" id="introSkip" type="button">Abrir Brand Book →</button>
+    </div>
+  </div>
+
+  <!-- Floating Chapter Rail (Desktop) -->
+  <aside class="chapter-rail" aria-label="Navegação por capítulos">
+    <a href="#capa" data-rail="capa" title="Capa"><span>00</span></a>
+    <a href="#transformacao" data-rail="transformacao" title="Antes e Depois"><span>01</span></a>
+    <a href="#estrategia" data-rail="estrategia" title="Estratégia"><span>02</span></a>
+    <a href="#marca" data-rail="marca" title="A Marca"><span>03</span></a>
+    <a href="#cores" data-rail="cores" title="Cores"><span>04</span></a>
+    <a href="#tipografia" data-rail="tipografia" title="Tipografia"><span>05</span></a>
+    <a href="#digital" data-rail="digital" title="Instagram & Digital"><span>06</span></a>
+    <a href="#uniformes" data-rail="uniformes" title="Uniformes"><span>07</span></a>
+    <a href="#downloads" data-rail="downloads" title="Downloads"><span>08</span></a>
+  </aside>
+
+  <!-- Sticky Navigation -->
+  <header class="topbar" id="topbar">
+    <div class="container topbar-inner">
+      <a href="#capa" class="topbar-brand" aria-label="Início Brand Book Mãos à Obra Serviços">
+        <img src="assets/logos/icone-m-amarelo.png" alt="Ícone M" class="topbar-icon" />
+        <div class="topbar-title">
+          <span class="brand-name">MÃOS À OBRA</span>
+          <span class="brand-tag">BRAND BOOK • EDIÇÃO 2026</span>
+        </div>
+      </a>
+
+      <nav class="topbar-nav" aria-label="Seções do Brand Book">
+        <a href="#transformacao" data-nav="transformacao"><span>01</span> Antes/Depois</a>
+        <a href="#estrategia" data-nav="estrategia"><span>02</span> Estratégia</a>
+        <a href="#marca" data-nav="marca"><span>03</span> A Marca</a>
+        <a href="#cores" data-nav="cores"><span>04</span> Cores</a>
+        <a href="#tipografia" data-nav="tipografia"><span>05</span> Tipografia</a>
+        <a href="#digital" data-nav="digital"><span>06</span> Digital</a>
+        <a href="#uniformes" data-nav="uniformes"><span>07</span> Uniformes</a>
+        <a href="#downloads" data-nav="downloads" class="nav-cta">Baixar Kit</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO / CAPA -->
+  <section class="hero dark-surface" id="capa">
+    <div class="hero-grid-bg" aria-hidden="true"></div>
+    <div class="hero-radial-glow" aria-hidden="true"></div>
+    <div class="grain-overlay" aria-hidden="true"></div>
+
+    <div class="container hero-inner">
+      <div class="hero-badges">
+        <span class="gift-badge">
+          <span class="gift-star">✦</span>
+          EDIÇÃO ESPECIAL DE PRESENTE • REBRANDING 2026
+        </span>
+        <span class="loc-badge">BRASÍLIA &amp; REGIÃO — DF</span>
+      </div>
+
+      <div class="hero-stage-card tilt-card" data-tilt="5">
+        <div class="stage-corner tl"></div>
+        <div class="stage-corner tr"></div>
+        <div class="stage-corner bl"></div>
+        <div class="stage-corner br"></div>
+        <div class="logo-sheen-wrap">
+          <img src="assets/logos/logo-cor-texto-branco.png" alt="Logo Oficial Mãos à Obra Serviços" class="hero-logo-img" />
+        </div>
+        <div class="stage-ruler">
+          <span>SISTEMA VISUAL v1.0</span>
+          <span>PRECISÃO MODULAR</span>
+        </div>
+      </div>
+
+      <div class="hero-copy">
+        <h1>
+          O capricho que vocês já entregam,<br />
+          <span class="text-accent">agora com cara de empresa grande.</span>
+        </h1>
+        <p>
+          Uma identidade visual completa, estratégica e pronta para uso — pensada para valorizar cada orçamento, destacar a <strong>Mãos à Obra Serviços</strong> em Brasília e passar confiança imediata antes mesmo da primeira mensagem no WhatsApp.
+        </p>
+        <div class="hero-actions">
+          <a href="#transformacao" class="btn btn-primary btn-glow">
+            Ver a Transformação ↓
+          </a>
+          <a href="#uniformes" class="btn btn-ghost">
+            Ver Uniformes
+          </a>
+          <a href="#downloads" class="btn btn-outline-light">
+            ⬇ Baixar Kit Completo
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-meta-strip">
+        <div class="meta-item">
+          <span class="meta-label">EMPRESA</span>
+          <span class="meta-val">Mãos à Obra Serviços</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">ESPECIALIDADES</span>
+          <span class="meta-val">Pintura • Acabamento Fino • Elétrica • Reformas</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">ENTREGÁVEIS</span>
+          <span class="meta-val">23 PNGs HD + 4 Uniformes + Brand Book</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">POSICIONAMENTO</span>
+          <span class="meta-val">Sólida, Limpa, Caprichada &amp; Acessível</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KINETIC MARQUEE BAND -->
+  <div class="marquee-band" aria-hidden="true">
+    <div class="marquee-track">
+      <span>PINTURA FINA</span><i>✦</i>
+      <span>ACABAMENTO DE PRECISÃO</span><i>✦</i>
+      <span>ELÉTRICA</span><i>✦</i>
+      <span>REFORMAS</span><i>✦</i>
+      <span>BRASÍLIA &amp; REGIÃO</span><i>✦</i>
+      <span>MÃOS À OBRA SERVIÇOS</span><i>✦</i>
+      <span>QUALIDADE &amp; CAPRICHO</span><i>✦</i>
+      <span>PINTURA FINA</span><i>✦</i>
+      <span>ACABAMENTO DE PRECISÃO</span><i>✦</i>
+      <span>ELÉTRICA</span><i>✦</i>
+      <span>REFORMAS</span><i>✦</i>
+      <span>BRASÍLIA &amp; REGIÃO</span><i>✦</i>
+      <span>MÃOS À OBRA SERVIÇOS</span><i>✦</i>
+      <span>QUALIDADE &amp; CAPRICHO</span><i>✦</i>
+    </div>
+  </div>
+
+  <!-- 01. TRANSFORMAÇÃO INTERATIVA (ANTES vs DEPOIS) -->
+  <section class="section section-light" id="transformacao">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-index">01 / A TRANSFORMAÇÃO</div>
+        <h2>Antes &amp; Depois — Arraste para Revelar</h2>
+        <p class="section-lead">
+          Deslize a barra dourada para o lado e veja o salto imediato de profissionalismo: saímos do ruído visual e dos clichês genéricos para uma marca firme, limpa e impossível de esquecer.
+        </p>
+      </div>
+
+      <div class="compare-shell reveal">
+        <div class="compare-stage" id="compareStage" tabindex="0" aria-label="Comparativo interativo antes e depois da marca">
+          <!-- AFTER (Full Base) -->
+          <img src="assets/mockups/depois-identidade.webp" alt="Nova Identidade Visual 2026 Mãos à Obra Serviços" class="compare-img compare-after" draggable="false" />
+          <span class="cmp-label cmp-label-right">NOVA IDENTIDADE • 2026</span>
+
+          <!-- BEFORE (Clipped Overlay) -->
+          <div class="compare-before-wrap" id="compareBeforeWrap">
+            <img src="assets/mockups/antes-identidade.webp" alt="Identidade anterior fase inicial" class="compare-img compare-before" draggable="false" />
+            <span class="cmp-label cmp-label-left">FASE ANTERIOR</span>
+          </div>
+
+          <!-- Draggable Handle -->
+          <div class="compare-divider" id="compareDivider">
+            <div class="compare-knob" aria-hidden="true">
+              <span>◀</span><span>▶</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="compare-controls">
+          <button class="cmp-snap-btn" data-pos="92" type="button">Ver Antes</button>
+          <button class="cmp-snap-btn active" data-pos="50" type="button">Comparar 50/50</button>
+          <button class="cmp-snap-btn" data-pos="8" type="button">Revelar Nova Marca ✦</button>
+        </div>
+      </div>
+
+      <!-- Key Takeaways -->
+      <div class="evolution-grid reveal">
+        <div class="evo-card evo-before">
+          <div class="evo-badge">DIAGNÓSTICO ANTERIOR</div>
+          <h3>O que estava segurando o crescimento</h3>
+          <ul>
+            <li>Três símbolos diferentes brigando na mesma arte (telhado, capacete e aperto de mãos).</li>
+            <li>Foto de perfil ilegível no círculo pequeno do Instagram e WhatsApp.</li>
+            <li>Mistura de 4 a 5 fontes (incluindo cursiva frágil em “Serviços”) e clichês comuns.</li>
+            <li>Descritor <em>“e muito mais...”</em> passando sensação de improviso em vez de especialista.</li>
+          </ul>
+        </div>
+        <div class="evo-card evo-after">
+          <div class="evo-badge evo-badge-accent">NOVA ERA • 2026</div>
+          <h3>O salto comercial instantâneo</h3>
+          <ul>
+            <li>Um único <strong>monograma “M” modular</strong> forte, limpo e memorável em qualquer tamanho.</li>
+            <li>Tipografia industrial-contemporânea em bloco compacto de 3 linhas (<code>MÃOS / À OBRA / SERVIÇOS</code>).</li>
+            <li>Amarelo, preto e branco mantidos — agora em tons maduros e dosagem profissional.</li>
+            <li>Percepção imediata de equipe organizada, limpeza, pontualidade e preço justo.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02. ESTRATÉGIA & POSICIONAMENTO -->
+  <section class="section section-mineral" id="estrategia">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-index">02 / ESTRATÉGIA</div>
+        <h2>Posicionamento &amp; Pilares da Marca</h2>
+        <p class="section-lead">
+          A marca foi calibrada exatamente para o público de Brasília e região: profissional o suficiente para gerar confiança na hora, e acessível o suficiente para o cliente chamar no WhatsApp sem achar que vai custar uma fortuna.
+        </p>
+      </div>
+
+      <div class="statement-card reveal">
+        <div class="statement-bar"></div>
+        <div class="statement-body">
+          <span class="eyebrow-sm">DECLARAÇÃO DE POSICIONAMENTO</span>
+          <blockquote>
+            “Para moradores e pequenos negócios de Brasília e região que precisam de <strong>pintura, acabamentos finos, elétrica e reformas</strong> sem dor de cabeça, a <strong>Mãos à Obra Serviços</strong> é a equipe que une <strong>execução caprichada, organização e preço justo</strong> — entregando o imóvel limpo, valorizado e dentro do combinado.”
+          </blockquote>
+        </div>
+      </div>
+
+      <div class="pillars-grid reveal">
+        <article class="pillar-card tilt-card" data-tilt="4">
+          <span class="pillar-num">01</span>
+          <h3>Precisão &amp; Capricho</h3>
+          <p>Alinhamento exato, recorte limpo de pintura e acabamento sem falhas — traduzidos nos cortes em 45° do símbolo.</p>
+        </article>
+        <article class="pillar-card tilt-card" data-tilt="4">
+          <span class="pillar-num">02</span>
+          <h3>Solidez &amp; Confiança</h3>
+          <p>Postura de empresa estruturada e equipe uniformizada, eliminando o receio de receber prestadores em casa.</p>
+        </article>
+        <article class="pillar-card tilt-card" data-tilt="4">
+          <span class="pillar-num">03</span>
+          <h3>Limpeza &amp; Método</h3>
+          <p>Espaço branco generoso e comunicação organizada para combater o maior trauma do cliente: obra suja e atraso.</p>
+        </article>
+        <article class="pillar-card tilt-card" data-tilt="4">
+          <span class="pillar-num">04</span>
+          <h3>Força Acessível</h3>
+          <p>Visual forte sem elitismo: passa credibilidade imediata mantendo proximidade com o público médio e médio-baixo.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03. A MARCA: ANATOMIA & PLAYGROUND INTERATIVO -->
+  <section class="section section-dark dark-surface" id="marca">
+    <div class="grain-overlay" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-index">03 / A MARCA</div>
+        <h2>Anatomia do Símbolo &amp; Playground ao Vivo</h2>
+        <p class="section-lead">
+          Inspecione a engenharia geométrica do monograma <strong>“M”</strong> e teste todas as variações oficiais da logo em diferentes superfícies em tempo real.
+        </p>
+      </div>
+
+      <!-- Interactive Blueprint Inspector -->
+      <div class="anatomy-grid reveal">
+        <div class="anatomy-visual">
+          <div class="blueprint-box" id="blueprintBox" data-layer="all">
+            <div class="bp-grid-lines" aria-hidden="true"></div>
+            <div class="bp-safezone" aria-hidden="true"><span>ÁREA DE RESPIRO</span></div>
+            <div class="bp-angle-guides" aria-hidden="true">
+              <i class="bp-diag-1"></i>
+              <i class="bp-diag-2"></i>
+              <span class="bp-deg">45°</span>
+            </div>
+            <img src="assets/logos/icone-m-amarelo.png" alt="Monograma M isolado" class="bp-icon" />
+          </div>
+
+          <div class="bp-toggles" role="group" aria-label="Camadas técnicas do símbolo">
+            <button class="bp-btn active" data-bp="all" type="button">Tudo</button>
+            <button class="bp-btn" data-bp="grid" type="button">Grid 1:1</button>
+            <button class="bp-btn" data-bp="angle" type="button">Ângulo 45°</button>
+            <button class="bp-btn" data-bp="safe" type="button">Respiro</button>
+            <button class="bp-btn" data-bp="clean" type="button">Limpo</button>
+          </div>
+        </div>
+
+        <div class="anatomy-points">
+          <h3>Construção do Monograma “M”</h3>
+          <div class="anatomy-item">
+            <span class="a-dot">01</span>
+            <div>
+              <strong>Bloco Estrutural 1:1 de Cantos Suavizados</strong>
+              <p>Forma fechada, robusta e perfeitamente equilibrada — funciona com máxima leitura no círculo do Instagram, no bordado do boné e na manga do uniforme.</p>
+            </div>
+          </div>
+          <div class="anatomy-item">
+            <span class="a-dot">02</span>
+            <div>
+              <strong>Recorte Diagonal em 45° (Esquadro &amp; Acabamento)</strong>
+              <p>O espaço negativo que divide o “M” evoca simultaneamente o esquadro da construção, a precisão de um corte perfeito de pintura e a solidez de estrutura.</p>
+            </div>
+          </div>
+          <div class="anatomy-item">
+            <span class="a-dot">03</span>
+            <div>
+              <strong>Assinatura Compacta em 3 Linhas</strong>
+              <p><code>MÃOS</code> / <code>À OBRA</code> / <code>SERVIÇOS</code> alinham exatamente à altura do ícone quadrado — eliminando a antiga fonte cursiva e criando uma assinatura imponente.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Logo Stage Playground -->
+      <div class="playground-wrap reveal">
+        <div class="playground-top">
+          <div class="playground-controls" role="tablist" aria-label="Testar variações de fundo da logo">
+            <button class="pg-btn active" data-variant="white" role="tab" aria-selected="true">Fundo Branco</button>
+            <button class="pg-btn" data-variant="dark" role="tab" aria-selected="false">Preto Grafite</button>
+            <button class="pg-btn" data-variant="yellow" role="tab" aria-selected="false">Amarelo Ouro</button>
+            <button class="pg-btn" data-variant="concrete" role="tab" aria-selected="false">Concreto Escuro</button>
+            <button class="pg-btn" data-variant="mono-white" role="tab" aria-selected="false">Mono Branca</button>
+            <button class="pg-btn" data-variant="mono-yellow" role="tab" aria-selected="false">Mono Amarela</button>
+          </div>
+        </div>
+
+        <div class="playground-stage stage-white tilt-card" data-tilt="3" id="logoStage">
+          <img src="assets/logos/logo-cor-texto-preto.png" alt="Visualização interativa da logo Mãos à Obra Serviços" id="logoStageImg" />
+          <div class="stage-caption" id="logoStageCaption">
+            <span class="stage-tag">PRINCIPAL CLARA</span>
+            <a href="assets/logos/logo-cor-texto-preto.png" download class="stage-dl-link" id="logoStageDl">⬇ Baixar esta variação (.PNG)</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rules Do / Don't -->
+      <div class="rules-grid reveal">
+        <div class="rule-box rule-do">
+          <div class="rule-head"><span class="rule-pill pill-do">FAZER</span> Boas Práticas</div>
+          <ul>
+            <li>Usar sempre os PNGs transparentes oficiais sobre fundos limpos com alto contraste.</li>
+            <li>Preservar área de respiro livre ao redor da logo (mínimo metade da largura do ícone).</li>
+            <li>Em espaços reduzidos (avatar, boné, manga), aplicar apenas o <strong>Monograma M isolado</strong>.</li>
+            <li>Manter sempre a grafia completa e correta: <strong>MÃOS À OBRA SERVIÇOS</strong>.</li>
+          </ul>
+        </div>
+        <div class="rule-box rule-dont">
+          <div class="rule-head"><span class="rule-pill pill-dont">NÃO FAZER</span> Usos Incorretos</div>
+          <ul>
+            <li>Nunca esticar, achatar, girar ou mudar a proporção entre o símbolo e o texto.</li>
+            <li>Não aplicar sombras artificiais, degradês, contornos externos ou efeitos 3D na matriz.</li>
+            <li>Não trocar o Amarelo Ouro (<code>#F5B400</code>) por amarelo neon ou marca-texto.</li>
+            <li>Não adicionar clichês antigos (capacete cartoon, telhadinho ou fonte cursiva) junto à marca.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04. SISTEMA CROMÁTICO -->
+  <section class="section section-light" id="cores">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-index">04 / CORES</div>
+        <h2>Paleta Oficial &amp; Regra de Dosagem</h2>
+        <p class="section-lead">
+          Preservamos a força do <strong>Amarelo, Preto e Branco</strong> que o cliente ama — refinando o tom exato e controlando a proporção de uso. <strong>Clique em qualquer bloco para copiar o código HEX na hora.</strong>
+        </p>
+      </div>
+
+      <div class="swatches-grid reveal">
+        <button class="swatch-card swatch-yellow tilt-card" data-tilt="5" data-copy="#F5B400" type="button">
+          <div class="swatch-top">
+            <span class="swatch-role">DESTAQUE / MARCA</span>
+            <span class="copy-hint">Copiar HEX</span>
+          </div>
+          <div class="swatch-bottom">
+            <h3>Amarelo Ouro Obra</h3>
+            <div class="swatch-codes">
+              <span>HEX <strong>#F5B400</strong></span>
+              <span>RGB 245 · 180 · 0</span>
+              <span>CMYK 0 · 27 · 100 · 4</span>
+            </div>
+          </div>
+        </button>
+
+        <button class="swatch-card swatch-black tilt-card" data-tilt="5" data-copy="#121315" type="button">
+          <div class="swatch-top">
+            <span class="swatch-role">AUTORIDADE / BASE</span>
+            <span class="copy-hint">Copiar HEX</span>
+          </div>
+          <div class="swatch-bottom">
+            <h3>Preto Grafite</h3>
+            <div class="swatch-codes">
+              <span>HEX <strong>#121315</strong></span>
+              <span>RGB 18 · 19 · 21</span>
+              <span>CMYK 75 · 68 · 64 · 85</span>
+            </div>
+          </div>
+        </button>
+
+        <button class="swatch-card swatch-white tilt-card" data-tilt="5" data-copy="#FFFFFF" type="button">
+          <div class="swatch-top">
+            <span class="swatch-role">LIMPEZA / ACABAMENTO</span>
+            <span class="copy-hint">Copiar HEX</span>
+          </div>
+          <div class="swatch-bottom">
+            <h3>Branco Puro</h3>
+            <div class="swatch-codes">
+              <span>HEX <strong>#FFFFFF</strong></span>
+              <span>RGB 255 · 255 · 255</span>
+              <span>CMYK 0 · 0 · 0 · 0</span>
+            </div>
+          </div>
+        </button>
+
+        <button class="swatch-card swatch-gray tilt-card" data-tilt="5" data-copy="#F4F4F2" type="button">
+          <div class="swatch-top">
+            <span class="swatch-role">SUPORTE NEUTRO</span>
+            <span class="copy-hint">Copiar HEX</span>
+          </div>
+          <div class="swatch-bottom">
+            <h3>Cinza Mineral</h3>
+            <div class="swatch-codes">
+              <span>HEX <strong>#F4F4F2</strong></span>
+              <span>RGB 244 · 244 · 242</span>
+              <span>CMYK 3 · 2 · 4 · 0</span>
+            </div>
+          </div>
+        </button>
+      </div>
+
+      <!-- Animated Dosage Bars -->
+      <div class="dosage-wrap reveal" id="dosageSection">
+        <div class="dosage-card">
+          <div class="dosage-head">
+            <h4>Digital, Orçamentos PDF &amp; Feed Informativo</h4>
+            <span>Sensação de limpeza, clareza e transparência</span>
+          </div>
+          <div class="dosage-bar">
+            <div class="d-seg d-white" data-width="60%">60% Branco</div>
+            <div class="d-seg d-black" data-width="30%">30% Grafite</div>
+            <div class="d-seg d-yellow" data-width="10%">10%</div>
+          </div>
+        </div>
+
+        <div class="dosage-card">
+          <div class="dosage-head">
+            <h4>Uniformes, Avatar, Fachada &amp; Peças de Impacto</h4>
+            <span>Contraste máximo, presença forte e praticidade na obra</span>
+          </div>
+          <div class="dosage-bar">
+            <div class="d-seg d-black" data-width="65%">65% Preto Grafite</div>
+            <div class="d-seg d-white" data-width="20%">20% Branco</div>
+            <div class="d-seg d-yellow" data-width="15%">15%</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05. TIPOGRAFIA + LABORATÓRIO AO VIVO -->
+  <section class="section section-dark dark-surface" id="tipografia">
+    <div class="grain-overlay" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-index">05 / TIPOGRAFIA</div>
+        <h2>Sistema Tipográfico &amp; Teste ao Vivo</h2>
+        <p class="section-lead">
+          Duas fontes gratuitas (Google Fonts / Canva) escolhidas para estender o DNA geométrico da logo para cada post, capa de Reels e proposta em PDF.
+        </p>
+      </div>
+
+      <div class="typo-grid reveal">
+        <div class="typo-card">
+          <span class="typo-role">DISPLAY &amp; TÍTULOS — GOOGLE FONTS / CANVA</span>
+          <div class="typo-specimen font-display">Chakra Petch</div>
+          <p class="typo-desc">Angular, firme e arquitetônica — conversa direto com os cortes em 45° do símbolo “M” e dá presença de marca grande nos títulos.</p>
+          <div class="typo-weights">
+            <span><strong>SemiBold 600</strong> — Subtítulos</span>
+            <span><strong>Bold 700</strong> — Títulos &amp; Capas</span>
+          </div>
+        </div>
+
+        <div class="typo-card">
+          <span class="typo-role">TEXTO &amp; ORÇAMENTOS — GOOGLE FONTS / CANVA</span>
+          <div class="typo-specimen font-body">Inter</div>
+          <p class="typo-desc">Leitura cristalina em telas pequenas de celular, propostas comerciais em PDF, descrições de serviços e WhatsApp.</p>
+          <div class="typo-weights">
+            <span><strong>Regular 400</strong> — Corpo</span>
+            <span><strong>Medium 500</strong> — Botões</span>
+            <span><strong>Bold 700</strong> — Valores</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Live Type Tester Lab -->
+      <div class="type-lab reveal">
+        <div class="type-lab-top">
+          <span class="eyebrow-sm yellow-text">LABORATÓRIO AO VIVO — DIGITE PARA TESTAR UM TÍTULO DE POST OU REELS</span>
+          <div class="type-presets">
+            <button class="preset-chip active" data-headline="PINTURA & ACABAMENTO FINO" data-sub="Capricho nos detalhes, limpeza total e entrega no prazo em Brasília." type="button">Pintura Fina</button>
+            <button class="preset-chip" data-headline="ORÇAMENTO SEM COMPROMISSO" data-sub="Atendimento rápido pelo WhatsApp para sua casa ou comércio no DF." type="button">Orçamento</button>
+            <button class="preset-chip" data-headline="ELÉTRICA & REFORMAS" data-sub="Equipe uniformizada, organizada e com preço justo do início ao fim." type="button">Elétrica</button>
+          </div>
+        </div>
+
+        <div class="type-lab-preview">
+          <div class="type-lab-badge">
+            <img src="assets/logos/icone-m-amarelo.png" alt="" />
+            <span>MÃOS À OBRA SERVIÇOS • DF</span>
+          </div>
+          <input type="text" id="typeLabInput" class="type-lab-input font-display" value="PINTURA & ACABAMENTO FINO" aria-label="Teste seu título na tipografia oficial" />
+          <p id="typeLabSub" class="type-lab-sub">Capricho nos detalhes, limpeza total e entrega no prazo em Brasília.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06. PRESENÇA DIGITAL & INSTAGRAM -->
+  <section class="section section-mineral" id="digital">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-index">06 / DIGITAL &amp; INSTAGRAM</div>
+        <h2>O Novo @obra.servicos na Prática</h2>
+        <p class="section-lead">
+          Simule o perfil atualizado no celular trocando entre os 3 avatares circulares oficiais, copie a bio estratégica pronta e visualize os materiais de uso imediato.
+        </p>
+      </div>
+
+      <div class="digital-split reveal">
+        <!-- Interactive Instagram Phone Simulator -->
+        <div class="ig-sim-wrap">
+          <div class="ig-controls">
+            <span class="ig-ctrl-label">Troque o avatar circular ao vivo:</span>
+            <div class="ig-pills">
+              <button class="ig-pill active" data-avatar="assets/avatars/avatar-preto-amarelo.png" type="button">Preto + Amarelo ★</button>
+              <button class="ig-pill" data-avatar="assets/avatars/avatar-amarelo-preto.png" type="button">Amarelo + Preto</button>
+              <button class="ig-pill" data-avatar="assets/avatars/avatar-branco-amarelo.png" type="button">Branco + Amarelo</button>
+            </div>
+          </div>
+
+          <div class="ig-phone-card">
+            <div class="ig-notch" aria-hidden="true"></div>
+            <div class="ig-topbar">
+              <span class="ig-handle">obra.servicos</span>
+              <span class="ig-dots">•••</span>
+            </div>
+            <div class="ig-header-row">
+              <div class="ig-avatar-ring">
+                <img src="assets/avatars/avatar-preto-amarelo.png" alt="Avatar Instagram Mãos à Obra Serviços" id="igAvatarPreview" />
+              </div>
+              <div class="ig-stats">
+                <div><strong>12</strong><span>posts</span></div>
+                <div><strong>+</strong><span>seguidores</span></div>
+                <div><strong>DF</strong><span>região</span></div>
+              </div>
+            </div>
+            <div class="ig-bio-block">
+              <div class="ig-name">MÃOS À OBRA SERVIÇOS</div>
+              <div class="ig-category">Pintura, Acabamentos e Reformas</div>
+              <p class="ig-bio-text" id="bioText">Pintura, acabamento fino, elétrica e reformas
+Capricho, limpeza e compromisso do início ao fim
+Brasília e região • Orçamento rápido no link abaixo 👇</p>
+              <div class="ig-link">wa.me/5561•••••••••</div>
+            </div>
+            <div class="ig-btns">
+              <span class="ig-btn-primary">Seguir</span>
+              <span class="ig-btn-sec">Mensagem</span>
+              <span class="ig-btn-sec">WhatsApp</span>
+            </div>
+            <!-- Branded Story Highlights Preview -->
+            <div class="ig-highlights" aria-label="Sugestão de destaques do Instagram">
+              <div class="ig-hl">
+                <div class="ig-hl-circle"><span>01</span></div>
+                <small>Pintura</small>
+              </div>
+              <div class="ig-hl">
+                <div class="ig-hl-circle"><span>02</span></div>
+                <small>Acabam.</small>
+              </div>
+              <div class="ig-hl">
+                <div class="ig-hl-circle"><span>03</span></div>
+                <small>Elétrica</small>
+              </div>
+              <div class="ig-hl">
+                <div class="ig-hl-circle hl-gold"><span>M</span></div>
+                <small>Orçamento</small>
+              </div>
+            </div>
+          </div>
+
+          <button class="btn btn-dark-sm" id="copyBioBtn" type="button">📋 Copiar Bio Otimizada p/ Instagram</button>
+        </div>
+
+        <!-- Applications Showcase -->
+        <div class="apps-stack">
+          <div class="app-card">
+            <div class="app-card-head">
+              <span class="eyebrow-sm">ORÇAMENTO PROFISSIONAL EM PDF / WORD</span>
+              <h4>Cabeçalho Comercial Pronto</h4>
+            </div>
+            <div class="app-img-frame lightbox-trigger" data-group="apps" data-src="assets/logos/cabecalho-orcamento.png" data-caption="Cabeçalho Oficial para Orçamentos em PDF / Word (2400×520 px)">
+              <img src="assets/logos/cabecalho-orcamento.png" alt="Cabeçalho para Orçamento PDF" />
+            </div>
+            <p>Um orçamento limpo em PDF com esse cabeçalho já coloca a Mãos à Obra muito acima de concorrentes que mandam preço solto em mensagem de texto.</p>
+          </div>
+
+          <div class="app-card">
+            <div class="app-card-head">
+              <span class="eyebrow-sm">CATÁLOGO DE VARIAÇÕES PNG (23 ARQUIVOS)</span>
+              <h4>Todas as Versões &amp; Recortes Circulares</h4>
+            </div>
+            <div class="app-img-frame lightbox-trigger" data-group="apps" data-src="assets/logos/catalogo-variacoes.png" data-caption="Catálogo Completo das Variações PNG e Simulação de Avatares Circulares">
+              <img src="assets/logos/catalogo-variacoes.png" alt="Catálogo completo das variações PNG" />
+            </div>
+            <p>Clique na imagem para ampliar — todas as variações (fundo transparente, sólido, monocromáticas e avatares) estão no pacote de download.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07. LOOKBOOK DE UNIFORMES -->
+  <section class="section section-dark dark-surface" id="uniformes">
+    <div class="grain-overlay" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-index">07 / UNIFORMES</div>
+        <h2>Lookbook de Uniformes &amp; Guia Técnico</h2>
+        <p class="section-lead">
+          Cada peça foi projetada para a rotina real em Brasília — da visita de orçamento ao sol forte e à pintura fina. <strong>Clique em qualquer prancha para abrir em tela cheia e navegar com as setas.</strong>
+        </p>
+      </div>
+
+      <!-- Uniform Category Filters -->
+      <div class="uniform-filters reveal" role="tablist" aria-label="Filtrar linha de uniformes">
+        <button class="uf-btn active" data-filter="all" type="button">Todos (4)</button>
+        <button class="uf-btn" data-filter="polo" type="button">Polo &amp; Boné</button>
+        <button class="uf-btn" data-filter="curta" type="button">Manga Curta</button>
+        <button class="uf-btn" data-filter="uv" type="button">Manga Longa Tecido Frio UV50+</button>
+      </div>
+
+      <div class="uniforms-grid" id="uniformsGrid">
+        <!-- Uniform 01 -->
+        <article class="uniform-card reveal" data-cat="polo">
+          <div class="uniform-img-wrap lightbox-trigger" data-group="uniforms" data-src="assets/mockups/uniforme-01-polo-bone.webp" data-caption="01. Uniforme Principal — Camisa Polo Preto Grafite (Frente e Costas) + Boné Bordado">
+            <img src="assets/mockups/uniforme-01-polo-bone.webp" alt="Mockup Camisa Polo Preta Frente e Costas + Boné" loading="lazy" />
+            <span class="zoom-badge">Ampliar ⤢</span>
+          </div>
+          <div class="uniform-body">
+            <div class="uniform-tag">01 • VISITAS TÉCNICAS, CONDOMÍNIOS &amp; ORÇAMENTOS</div>
+            <h3>Camisa Polo Preto Grafite + Boné</h3>
+            <p>Visual de empresa estruturada na hora de fechar o serviço. O friso fino em Amarelo Ouro na gola e nos punhos eleva o padrão com custo mínimo.</p>
+            <div class="spec-chips">
+              <span><strong>Tecido:</strong> Piquet PA / PV</span>
+              <span><strong>Peito:</strong> 9–10 cm (DTF/Bordado)</span>
+              <span><strong>Costas:</strong> 26–28 cm (Silk/DTF)</span>
+              <span><strong>Boné:</strong> Ícone M 5,5 cm</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Uniform 02 -->
+        <article class="uniform-card reveal" data-cat="curta">
+          <div class="uniform-img-wrap lightbox-trigger" data-group="uniforms" data-src="assets/mockups/uniforme-02-camisetas.webp" data-caption="02. Camisetas Operacionais — Preta (Obra/Elétrica) + Branca (Pintura/Massa)">
+            <img src="assets/mockups/uniforme-02-camisetas.webp" alt="Mockup Camisetas Operacionais Preta e Branca" loading="lazy" />
+            <span class="zoom-badge">Ampliar ⤢</span>
+          </div>
+          <div class="uniform-body">
+            <div class="uniform-tag">02 • OPERAÇÃO DIÁRIA (MANGA CURTA)</div>
+            <h3>Camisetas Preta &amp; Branca (Pintura)</h3>
+            <p>Versão <strong>Preta Grafite</strong> para reformas e elétrica; versão <strong>Branca</strong> inteligente para dias de pintura e massa corrida, mantendo a equipe sempre limpa.</p>
+            <div class="spec-chips">
+              <span><strong>Tecido:</strong> PV anti-pilling / Algodão 30.1</span>
+              <span><strong>Peito:</strong> 9–10 cm</span>
+              <span><strong>Manga:</strong> Ícone M 4,5–5 cm</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Uniform 03 -->
+        <article class="uniform-card reveal" data-cat="uv">
+          <div class="uniform-img-wrap lightbox-trigger" data-group="uniforms" data-src="assets/mockups/uniforme-03-uv-preta.webp" data-caption="03. Manga Longa Tecido Frio UV50+ — Preto Grafite (Frente e Costas)">
+            <img src="assets/mockups/uniforme-03-uv-preta.webp" alt="Mockup Camisa Manga Longa Tecido Frio Preta" loading="lazy" />
+            <span class="zoom-badge">Ampliar ⤢</span>
+          </div>
+          <div class="uniform-body">
+            <div class="uniform-tag">03 • TECIDO FRIO UV50+ (ESCURA)</div>
+            <h3>Manga Longa UV50+ — Preto Grafite</h3>
+            <p>Proteção solar, conforto térmico e proteção dos braços na obra — viés interno amarelo na gola, pesponto discreto no punho, selo “M” na manga e logo grande nas costas.</p>
+            <div class="spec-chips">
+              <span><strong>Tecido:</strong> Poliamida + Elastano UV50+</span>
+              <span><strong>Estampa:</strong> DTF Elástico / Silk Flexível</span>
+              <span><strong>Manga:</strong> Ícone M 5 cm</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Uniform 04 -->
+        <article class="uniform-card reveal" data-cat="uv">
+          <div class="uniform-img-wrap lightbox-trigger" data-group="uniforms" data-src="assets/mockups/uniforme-04-uv-branca.webp" data-caption="04. Manga Longa Tecido Frio UV50+ — Branca (Frente e Costas)">
+            <img src="assets/mockups/uniforme-04-uv-branca.webp" alt="Mockup Camisa Manga Longa Tecido Frio Branca" loading="lazy" />
+            <span class="zoom-badge">Ampliar ⤢</span>
+          </div>
+          <div class="uniform-body">
+            <div class="uniform-tag">04 • TECIDO FRIO UV50+ (SOL FORTE &amp; PINTURA)</div>
+            <h3>Manga Longa UV50+ — Branca</h3>
+            <p>Máxima frescura para áreas externas sob o sol de Brasília e pintura fina — aceita sublimação toque-zero (não desbota, não descasca e respira 100%).</p>
+            <div class="spec-chips">
+              <span><strong>Tecido:</strong> Poliamida UV50+ (150–170g)</span>
+              <span><strong>Estampa:</strong> Sublimação Toque-Zero ou DTF</span>
+              <span><strong>Costas:</strong> 26–28 cm</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 08. CENTRAL DE DOWNLOADS -->
+  <section class="section section-light" id="downloads">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-index">08 / ARQUIVOS FINAIS</div>
+        <h2>Tudo Pronto Para Usar Hoje Mesmo</h2>
+        <p class="section-lead">
+          Baixe o pacote completo organizado em pastas ou pegue individualmente os PNGs em alta resolução com fundo transparente limpo — prontos para Instagram, WhatsApp, Canva, gráficas e confecção de uniformes.
+        </p>
+      </div>
+
+      <!-- Master ZIP Banner -->
+      <div class="zip-banner reveal">
+        <div class="zip-info">
+          <span class="zip-pill">✦ PACOTE COMPLETO DO PRESENTE (.ZIP — 5,2 MB)</span>
+          <h3>Baixar Kit Completo da Marca</h3>
+          <p>Contém os <strong>23 arquivos finais em PNG</strong> (transparentes, fundos sólidos, 6 avatares 1080×1080, marcas d’água p/ Reels, capa e cabeçalho de orçamento) + os <strong>4 mockups de uniformes em PNG</strong> + <strong>Guias de Uso e Confecção</strong>.</p>
+        </div>
+        <div class="zip-actions">
+          <a href="assets/downloads/kit-maos-a-obra-servicos-completo.zip" download class="btn btn-primary btn-lg btn-glow" id="downloadZipBtn">
+            ⬇ Baixar Kit Completo (.ZIP)
+          </a>
+          <button class="btn btn-outline-dark" id="printPdfBtn" type="button">
+            🖨️ Imprimir / Salvar Brand Book (PDF)
+          </button>
+        </div>
+      </div>
+
+      <!-- Direct Quick Downloads -->
+      <div class="dl-grid reveal">
+        <a href="assets/logos/logo-cor-texto-preto.png" download="maos-a-obra-logo-transparente-texto-preto.png" class="dl-card">
+          <div class="dl-preview dl-bg-light"><img src="assets/logos/logo-cor-texto-preto.png" alt="Logo fundo claro" /></div>
+          <div class="dl-meta">
+            <strong>Logo Principal — Texto Preto</strong>
+            <span>PNG Transparente • p/ fundos claros</span>
+          </div>
+        </a>
+
+        <a href="assets/logos/logo-cor-texto-branco.png" download="maos-a-obra-logo-transparente-texto-branco.png" class="dl-card">
+          <div class="dl-preview dl-bg-dark"><img src="assets/logos/logo-cor-texto-branco.png" alt="Logo fundo escuro" /></div>
+          <div class="dl-meta">
+            <strong>Logo Principal — Texto Branco</strong>
+            <span>PNG Transparente • p/ camisa preta/fotos</span>
+          </div>
+        </a>
+
+        <a href="assets/logos/icone-m-amarelo.png" download="maos-a-obra-icone-m-amarelo.png" class="dl-card">
+          <div class="dl-preview dl-bg-dark"><img src="assets/logos/icone-m-amarelo.png" alt="Ícone M amarelo" /></div>
+          <div class="dl-meta">
+            <strong>Ícone “M” Amarelo Isolado</strong>
+            <span>PNG Transparente • boné, manga e selo</span>
+          </div>
+        </a>
+
+        <a href="assets/avatars/avatar-preto-amarelo.png" download="maos-a-obra-avatar-instagram-whatsapp.png" class="dl-card">
+          <div class="dl-preview dl-bg-light"><img src="assets/avatars/avatar-preto-amarelo.png" alt="Avatar Instagram" class="dl-avatar-img" /></div>
+          <div class="dl-meta">
+            <strong>Foto de Perfil Oficial (Avatar)</strong>
+            <span>1080×1080 • Instagram &amp; WhatsApp</span>
+          </div>
+        </a>
+
+        <a href="assets/logos/marca-dagua-reels.png" download="maos-a-obra-marca-dagua-reels.png" class="dl-card">
+          <div class="dl-preview dl-bg-dark"><img src="assets/logos/marca-dagua-reels.png" alt="Marca d'água Reels" /></div>
+          <div class="dl-meta">
+            <strong>Marca d’Água p/ Reels (45%)</strong>
+            <span>PNG Transparente • vídeos antes/depois</span>
+          </div>
+        </a>
+
+        <a href="assets/logos/cabecalho-orcamento.png" download="maos-a-obra-cabecalho-orcamento.png" class="dl-card">
+          <div class="dl-preview dl-bg-light"><img src="assets/logos/cabecalho-orcamento.png" alt="Cabeçalho de orçamento" /></div>
+          <div class="dl-meta">
+            <strong>Cabeçalho de Orçamento</strong>
+            <span>2400×520 • Word, Docs &amp; Canva</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GIFT DEDICATION FOOTER -->
+  <footer class="footer dark-surface">
+    <div class="container">
+      <div class="dedication-box">
+        <span class="dedication-kicker">✦ MÃOS À OBRA — NOVO CAPÍTULO</span>
+        <h3>Que essa nova identidade abra muitas portas, obras e conquistas.</h3>
+        <p>Feito com cuidado e capricho — para que a imagem da <strong>Mãos à Obra Serviços</strong> represente à altura a dedicação e a qualidade que vocês entregam em cada projeto em Brasília e região.</p>
+        <button class="btn btn-ghost btn-replay" id="replayIntroBtn" type="button">↻ Rever Abertura</button>
+      </div>
+
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/logos/logo-cor-texto-branco.png" alt="Mãos à Obra Serviços" />
+        </div>
+        <div class="footer-info">
+          <p><strong>Manual de Identidade Visual (Brand Book v1.0)</strong></p>
+          <p>Pintura • Acabamento Fino • Elétrica • Reformas — Brasília e Região (DF)</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal with Prev/Next -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Fechar visualização">✕</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Imagem anterior">‹</button>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Próxima imagem">›</button>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightboxImg" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Copy Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
