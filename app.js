@@ -1,6 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
   /* =========================================================
-     1. CINEMATIC GIFT INTRO CURTAIN
+     1. CINEMATIC CHRISTMAS GIFT INTRO CURTAIN
   ========================================================= */
   const curtain = document.getElementById("introCurtain");
   const introSkip = document.getElementById("introSkip");
@@ -18,11 +18,11 @@ document.addEventListener("DOMContentLoaded", () => {
     curtain.classList.remove("dismissed");
     window.scrollTo({ top: 0, behavior: "smooth" });
     clearTimeout(autoDismissTimer);
-    autoDismissTimer = setTimeout(dismissCurtain, 2600);
+    autoDismissTimer = setTimeout(dismissCurtain, 3200);
   }
 
   if (curtain) {
-    autoDismissTimer = setTimeout(dismissCurtain, 2350);
+    autoDismissTimer = setTimeout(dismissCurtain, 3200);
     if (introSkip) introSkip.addEventListener("click", dismissCurtain);
     curtain.addEventListener("click", (e) => {
       if (e.target === curtain) dismissCurtain();
@@ -164,17 +164,16 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     });
 
-    // Gentle auto-nudge hint the first time the slider enters viewport
     let hinted = false;
     const hintObs = new IntersectionObserver((entries) => {
       if (entries[0].isIntersecting && !hinted) {
         hinted = true;
         setTimeout(() => {
-          if (!dragging) setComparePosition(34, true);
+          if (!dragging) setComparePosition(30, true);
           setTimeout(() => {
             if (!dragging) setComparePosition(50, true);
-          }, 650);
-        }, 450);
+          }, 680);
+        }, 420);
         hintObs.disconnect();
       }
     }, { threshold: 0.45 });
@@ -182,53 +181,15 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   /* =========================================================
-     6. BLUEPRINT LAYER INSPECTOR
-  ========================================================= */
-  const bpBox = document.getElementById("blueprintBox");
-  const bpBtns = document.querySelectorAll(".bp-btn");
-
-  bpBtns.forEach((btn) => {
-    btn.addEventListener("click", () => {
-      bpBtns.forEach((b) => b.classList.remove("active"));
-      btn.classList.add("active");
-      if (bpBox) bpBox.dataset.layer = btn.dataset.bp;
-    });
-  });
-
-  /* =========================================================
-     7. INTERACTIVE LOGO PLAYGROUND (6 MODES)
+     6. INTERACTIVE LOGO PLAYGROUND (6 MODES)
   ========================================================= */
   const VARIANTS = {
-    white: {
-      stageClass: "stage-white",
-      src: "assets/logos/logo-cor-texto-preto.png",
-      tag: "PRINCIPAL CLARA"
-    },
-    dark: {
-      stageClass: "stage-dark",
-      src: "assets/logos/logo-cor-texto-branco.png",
-      tag: "PRINCIPAL ESCURA"
-    },
-    yellow: {
-      stageClass: "stage-yellow",
-      src: "assets/logos/logo-preta-1cor.png",
-      tag: "ALTO IMPACTO (AMARELO)"
-    },
-    concrete: {
-      stageClass: "stage-concrete",
-      src: "assets/logos/logo-cor-texto-branco.png",
-      tag: "APLICAÇÃO SOBRE CONCRETO"
-    },
-    "mono-white": {
-      stageClass: "stage-dark",
-      src: "assets/logos/logo-branca-1cor.png",
-      tag: "MONOCROMÁTICA BRANCA"
-    },
-    "mono-yellow": {
-      stageClass: "stage-dark",
-      src: "assets/logos/logo-amarela-1cor.png",
-      tag: "MONOCROMÁTICA AMARELA"
-    }
+    white: { stageClass: "stage-white", src: "assets/logos/logo-cor-texto-preto.png", tag: "PRINCIPAL CLARA" },
+    dark: { stageClass: "stage-dark", src: "assets/logos/logo-cor-texto-branco.png", tag: "PRINCIPAL ESCURA" },
+    yellow: { stageClass: "stage-yellow", src: "assets/logos/logo-preta-1cor.png", tag: "FUNDO AMARELO" },
+    concrete: { stageClass: "stage-concrete", src: "assets/logos/logo-cor-texto-branco.png", tag: "SOBRE CONCRETO" },
+    "mono-white": { stageClass: "stage-dark", src: "assets/logos/logo-branca-1cor.png", tag: "MONOCROMÁTICA BRANCA" },
+    "mono-yellow": { stageClass: "stage-dark", src: "assets/logos/logo-amarela-1cor.png", tag: "MONOCROMÁTICA AMARELA" }
   };
 
   const stage = document.getElementById("logoStage");
@@ -264,7 +225,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   /* =========================================================
-     8. CLICK-TO-COPY COLOR SWATCHES & ANIMATED DOSAGE BARS
+     7. CLICK-TO-COPY COLOR SWATCHES
   ========================================================= */
   document.querySelectorAll(".swatch-card").forEach((card) => {
     card.addEventListener("click", () => {
@@ -273,37 +234,8 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  const dosageSection = document.getElementById("dosageSection");
-  if (dosageSection) {
-    const dosageObs = new IntersectionObserver((entries) => {
-      if (entries[0].isIntersecting) {
-        dosageSection.querySelectorAll(".d-seg").forEach((seg) => {
-          seg.style.width = seg.dataset.width;
-        });
-        dosageObs.disconnect();
-      }
-    }, { threshold: 0.3 });
-    dosageObs.observe(dosageSection);
-  }
-
   /* =========================================================
-     9. LIVE TYPOGRAPHY LAB PRESETS
-  ========================================================= */
-  const typeInput = document.getElementById("typeLabInput");
-  const typeSub = document.getElementById("typeLabSub");
-  const presetChips = document.querySelectorAll(".preset-chip");
-
-  presetChips.forEach((chip) => {
-    chip.addEventListener("click", () => {
-      presetChips.forEach((c) => c.classList.remove("active"));
-      chip.classList.add("active");
-      if (typeInput) typeInput.value = chip.dataset.headline;
-      if (typeSub) typeSub.textContent = chip.dataset.sub;
-    });
-  });
-
-  /* =========================================================
-     10. INSTAGRAM AVATAR SIMULATOR & COPY BIO
+     8. INSTAGRAM AVATAR SIMULATOR & COPY BIO
   ========================================================= */
   const igAvatarPreview = document.getElementById("igAvatarPreview");
   const igPills = document.querySelectorAll(".ig-pill");
@@ -320,12 +252,12 @@ document.addEventListener("DOMContentLoaded", () => {
   const bioText = document.getElementById("bioText");
   if (copyBioBtn && bioText) {
     copyBioBtn.addEventListener("click", () => {
-      copyText(bioText.textContent.trim(), "✦ Bio otimizada copiada para o Instagram!");
+      copyText(bioText.textContent.trim(), "✦ Bio copiada para o Instagram!");
     });
   }
 
   /* =========================================================
-     11. UNIFORM LOOKBOOK FILTERS
+     9. UNIFORM LOOKBOOK FILTERS
   ========================================================= */
   const ufBtns = document.querySelectorAll(".uf-btn");
   const uniformCards = document.querySelectorAll(".uniform-card");
@@ -343,7 +275,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   /* =========================================================
-     12. LIGHTBOX WITH PREV / NEXT NAVIGATION
+     10. LIGHTBOX WITH PREV / NEXT NAVIGATION
   ========================================================= */
   const lightbox = document.getElementById("lightbox");
   const lightboxImg = document.getElementById("lightboxImg");
@@ -410,7 +342,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   /* =========================================================
-     13. GOLDEN CONFETTI CELEBRATION ON FULL KIT DOWNLOAD
+     11. GOLDEN CONFETTI CELEBRATION ON FULL KIT DOWNLOAD
   ========================================================= */
   const confettiCanvas = document.getElementById("confettiCanvas");
   const dlZipBtn = document.getElementById("downloadZipBtn");
@@ -421,8 +353,8 @@ document.addEventListener("DOMContentLoaded", () => {
     confettiCanvas.width = window.innerWidth;
     confettiCanvas.height = window.innerHeight;
 
-    const colors = ["#F5B400", "#FFD859", "#FFFFFF", "#D49B00", "#2A2D35"];
-    const particles = Array.from({ length: 110 }, () => ({
+    const colors = ["#F5B400", "#FFD859", "#FFFFFF", "#D49B00", "#DC2626"];
+    const particles = Array.from({ length: 115 }, () => ({
       x: confettiCanvas.width * (0.25 + Math.random() * 0.5),
       y: confettiCanvas.height * 0.65,
       vx: (Math.random() - 0.5) * 16,
@@ -470,17 +402,12 @@ document.addEventListener("DOMContentLoaded", () => {
   if (dlZipBtn) {
     dlZipBtn.addEventListener("click", () => {
       launchGoldenConfetti();
-      showToast("✦ Baixando o Kit Completo da Mãos à Obra Serviços!");
+      showToast("✦ Feliz Natal! Baixando o Kit Completo...");
     });
   }
 
-  const printBtn = document.getElementById("printPdfBtn");
-  if (printBtn) {
-    printBtn.addEventListener("click", () => window.print());
-  }
-
   /* =========================================================
-     14. SCROLL REVEAL & ACTIVE NAV / RAIL HIGHLIGHT
+     12. SCROLL REVEAL & ACTIVE NAV / RAIL HIGHLIGHT
   ========================================================= */
   const reveals = document.querySelectorAll(".reveal");
   const revealObs = new IntersectionObserver((entries) => {
